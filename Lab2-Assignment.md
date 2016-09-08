@@ -1,1 +1,1 @@
-https://github.com/ganeshtaduri/RealTimeBigData_Labs
+https://github.com/ganeshtaduri/RealTimeBigData_Labs/blob/master/Documentation/Tutorial%202%20Report.docx
